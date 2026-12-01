@@ -1,0 +1,91 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef3f8;
+  color: #333;
+  padding: 20px;
+}
+
+header {
+  margin-bottom: 30px;
+}
+
+h1 {
+  color: #003366;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  margin-bottom: 12px;
+}
+
+/* 21A: responsive images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 8px;
+}
+
+.spacer {
+  margin-top: 4000px;
+}
+
+/* 21B: mobile-first card grid */
+
+/* phone: one column, no media query */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d5dde5;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+/* 21D: card text */
+.card .tags {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.card h3 {
+  color: #003366;
+  margin-bottom: 8px;
+}
+
+#count-line {
+  margin: 10px 0 15px;
+}
+
+/* two columns when there is room */
+@media (min-width: 700px) {
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* three columns on a wide screen (must stay after the 700px block) */
+@media (min-width: 1000px) {
+  .cards {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}

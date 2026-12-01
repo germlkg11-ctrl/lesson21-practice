@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 21 Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Lesson 21 Practice</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>21A: The browser picks the file</h2>
+      <figure>
+        <img
+          id="skyline"
+          src="images/skyline-800.jpg"
+          srcset="images/skyline-400.jpg 400w,
+                  images/skyline-800.jpg 800w,
+                  images/skyline-1200.jpg 1200w"
+          sizes="100vw"
+          width="800"
+          height="533"
+          alt="A test picture that shows its own width in large letters"
+        >
+        <figcaption>
+          The number in the picture is the file the browser chose.
+          <span id="chosen"></span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>21D: Cards from an array</h2>
+
+      <p>
+        <label for="tag-filter">Show cards tagged</label>
+        <select id="tag-filter">
+          <option value="all">All</option>
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="js">JavaScript</option>
+          <option value="node">Node</option>
+        </select>
+      </p>
+
+      <p id="count-line"></p>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section class="spacer">
+      <h2>21A: A picture far down the page</h2>
+      <p>Scroll to see it load.</p>
+      <img
+        src="images/far-down.jpg"
+        width="400"
+        height="267"
+        loading="lazy"
+        alt="A grey test picture that the browser loads only when you scroll near it"
+      >
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
